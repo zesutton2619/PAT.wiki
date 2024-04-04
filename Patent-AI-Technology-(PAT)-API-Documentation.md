@@ -34,7 +34,7 @@ KEY=your_encryption_key
 Run the Application: Start the Flask application to run the PAT API.
 
 ```bash
-download.py
+python download.py
 ```
 
 ```bash
