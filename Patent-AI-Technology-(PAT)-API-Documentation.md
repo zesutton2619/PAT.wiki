@@ -38,7 +38,7 @@ python download.py
 ```
 
 ```bash
-python app.py
+python main.py
 ```
 
 ## Endpoints
