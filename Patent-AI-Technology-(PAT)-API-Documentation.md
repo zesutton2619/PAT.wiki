@@ -12,16 +12,6 @@ Welcome to the Patent AI Technology (PAT) API documentation. This page provides 
 The PAT API is designed to provide users with access to patent-related functionalities, including retrieving, processing, comparing, and analyzing patent documents. It utilizes various libraries and tools in Python to achieve these tasks efficiently.
 
 ## Getting Started
-
-Sure, I can help you draft a Wiki page for your GitHub repository. Below is a suggested structure and content for your Wiki page:
-
-Patent AI Technology (PAT) API Documentation
-Welcome to the Patent AI Technology (PAT) API documentation. This page provides an overview of the functionality and usage of the PAT API, including its various endpoints and underlying processes.
-
-Introduction
-The PAT API is designed to provide users with access to patent-related functionalities, including retrieving, processing, comparing, and analyzing patent documents. It utilizes various libraries and tools in Python to achieve these tasks efficiently.
-
-Getting Started
 To use the PAT API, you need to set up the environment and install the required dependencies. Follow the steps below to get started:
 
 Clone the Repository: Clone the PAT repository from GitHub to your local machine.
@@ -42,6 +32,10 @@ PAULO_OPENAI_API_KEY=your_openai_api_key
 KEY=your_encryption_key
 ```
 Run the Application: Start the Flask application to run the PAT API.
+
+```bash
+download.py
+```
 
 ```bash
 python app.py
