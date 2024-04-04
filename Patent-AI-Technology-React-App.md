@@ -1,5 +1,8 @@
 Welcome to the Patent AI Technology (PAT) React App documentation this will provide an overview of how to set up the application and its features.
 
+# React App
+![image](https://github.com/zesutton2619/PAT/assets/93284379/73aee1f7-58e4-4385-883d-f1361cc39a26)
+![image](https://github.com/zesutton2619/PAT/assets/93284379/dd3552a5-8dff-4291-b6c3-0ecffc870d24)
 
 ## Contents
 1. 
@@ -41,3 +44,23 @@ Once the development server is running, you can access the PAT React App by open
 That's it! You've successfully set up the PAT React App locally on your machine. You can now start exploring its features and functionality.
 
 ## Features
+
+### Home Text in Top Nav Bar
+Whenever you click the Home text in the top navigation bar you will be taken to the home screen.
+
+### Our Team Text in Top Nav Bar
+This takes you to a new page where you can learn more about the team that built this project
+
+### About Pat Text in Top Nav Bar
+This redirects you to the GitHub repository where you can find information about the project. 
+
+### Upload Patent:
+To upload a patent to be compared directly to another patent or a general list of the same category of patents select the "Choose a file" button in the Upload Patent container and select the patent to upload. 
+
+### Add Patent:
+To upload a patent to be directly compared to the first patent you selected in the Upload Patent container, click the "Choose a file" button in the Add Patent container and select the patent you want to upload. 
+
+### Select Category:
+To select which category of patents the patent that was uploaded to the Upload Patent container is compared to select a category from the dropdown in the Select Category container. 
+
+### 
