@@ -63,4 +63,27 @@ To upload a patent to be directly compared to the first patent you selected in t
 ### Select Category:
 To select which category of patents the patent that was uploaded to the Upload Patent container is compared to select a category from the dropdown in the Select Category container. 
 
-### 
+### Eagle Hacks Text in Top Nav Bar
+This takes you to a new page where you can learn more about Eagle Hacks 2024 and more information based on this project's event.
+
+### Direct Compare:
+Compares the uploaded patent and additional patent and provides more accurate results pertaining to the comparison.
+
+### General Compare:
+Compares the uploaded patent and the select category of patents for a more general analysis pertaining to the comparison.
+
+### Talk to PAT:
+Allows for a conversation with PAT, a patent AI chatbot specifically designed to help better understand similarities between selected patents.
+
+### Syntax Similarity Result
+Shows the percentage of similarities in syntax to selected patents.
+
+### Context Similarity Result
+Shows the percentage of contextual similarities in selected patents.
+
+### Most Similar Patent Found
+Shows the most similar patent found.
+
+
+
+
