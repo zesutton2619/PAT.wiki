@@ -8,7 +8,7 @@
 
 ## Contents
 
-1. [What is PAT?](https://github.com/zesutton2619/PAT/wiki/_new#what-is-pat)
+1. [What is PAT?](https://github.com/zesutton2619/PAT/wiki/Home/_edit#what-is-pat)
 2. [What is PAT for?](https://github.com/zesutton2619/PAT/wiki/_new#what-is-pat-for)
 3. [What Problem does PAT solve?](https://github.com/zesutton2619/PAT/wiki/_new#what-problem-does-pat-solve)
 4. [How does PAT accomplish Its Goals?](https://github.com/zesutton2619/PAT/wiki/_new#how-does-pat-accomplish-its-goals)
