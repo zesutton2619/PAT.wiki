@@ -82,7 +82,7 @@ Shows the percentage of similarities in syntax to selected patents.
 Shows the percentage of contextual similarities in selected patents.
 
 ### Most Similar Patent Found
-Shows the most similar patent found.
+Shows the file name of the most similar patent found.
 
 
 
