@@ -17,7 +17,7 @@ To use the PAT API, you need to set up the environment and install the required 
 Clone the Repository: Clone the PAT repository from GitHub to your local machine.
 
 ```bash
-git clone -b backend-2.0 https://github.com/your_username/pat-api.git
+git clone -b backend-2.0 https://github.com/zesutton2619/PAT.git
 ```
 
 Install Dependencies: Install the necessary Python libraries using pip.
