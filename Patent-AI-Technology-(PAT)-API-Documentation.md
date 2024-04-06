@@ -23,6 +23,10 @@ git clone -b backend-2.0 https://github.com/zesutton2619/PAT.git
 Install Dependencies: Install the necessary Python libraries using pip.
 
 ```bash
+cd PAT
+```
+
+```bash
 pip install -r requirements.txt
 ```
 Set Up Environment Variables: Create a .env file in the root directory of the repository and configure environment variables, including the OpenAI API key and encryption key.
