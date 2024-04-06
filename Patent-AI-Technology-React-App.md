@@ -18,7 +18,7 @@ Clone the Repository:
 
 1. Clone the PAT React App repository from GitHub to your local machine using the following command:
 ```bash
-git clone -b PAT-2.0 https://github.com/zesutton2619/PAT.git
+git clone -b PAT-3.9 https://github.com/zesutton2619/PAT.git
 ```
 2. Navigate to the Project Directory:
 
