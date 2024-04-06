@@ -84,6 +84,11 @@ Shows the percentage of contextual similarities in selected patents.
 ### Most Similar Patent Found
 Shows the file name of the most similar patent found.
 
+### Patent Manager
+Allows for changing the patents under each patent category, as well as 
 
+### Patent Viewer
+#### Select Patent
+#### 
 
 
