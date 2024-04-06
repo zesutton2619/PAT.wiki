@@ -42,7 +42,7 @@ npm start
 
 ## Access the Application:
 
-Start the Flask server then once the development server is running, you can access the PAT React App by opening a web browser and navigating to http://localhost:3000. That's it! You've successfully set up the PAT React App locally on your machine. You can now start exploring its features and functionality.
+Start the Flask server by following the directions [here](https://github.com/zesutton2619/PAT/wiki/Patent-AI-Technology-(PAT)-API-Documentation) then once the development server is running, you can access the PAT React App by opening a web browser and navigating to http://localhost:3000. That's it! You've successfully set up the PAT React App locally on your machine. You can now start exploring its features and functionality.
 
 ## Features
 
