@@ -27,9 +27,11 @@ Change directory to the cloned repository:
 cd PAT
 ```
 ```bash
+npm install
+```
+```bash
 cd client
 ```
-3. Install Dependencies:
 ```bash
 npm install
 ```
